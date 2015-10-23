@@ -3,6 +3,9 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
+- [Google Analytics](#google-analytics)
+- [Collections](#collections)
+- [Validations](#validations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
